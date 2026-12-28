@@ -1,5 +1,7 @@
 # "Disco Light" app for the Microsoft Windows 10 IoT Core
 
+[![AI-assisted PRs welcome](https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen)](AI_POLICY.md)
+
 This app was written using C#. It shows a solid color on the attached display. Also it provides a REST-ful API to change the color shown.
 
 The goal of this project is to put the image unit of a old used display infront of a normal ceiling lamp to dynamically change the light color and brightness.
